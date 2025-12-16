@@ -1,0 +1,49 @@
+.startMenu {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  height: 100%;
+}
+
+.top,
+.bottom {
+  flex: 1;
+  position: relative;
+  z-index: 2;
+}
+
+.bottom {
+  margin-bottom: 20%;
+}
+
+.title {
+  margin-bottom: 40px;
+  color: #fff;
+  padding: 10px 20px 0;
+  border: 5px solid #ee1c27;
+  position: relative;
+  z-index: 2;
+}
+
+.titleTop {
+  font-size: 18px;
+
+  @media screen and (min-width: 1024px) {
+    font-size: 80px;
+  }
+}
+
+.titleBottom {
+  font-size: 46px;
+
+  @media screen and (min-width: 1024px) {
+    font-size: 200px;
+  }
+}
+
+.buttons {
+  display: flex;
+  gap: 20px;
+  flex-direction: column;
+}

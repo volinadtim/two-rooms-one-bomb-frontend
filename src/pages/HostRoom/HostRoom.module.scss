@@ -1,0 +1,67 @@
+.hostRoom {
+  height: 100%;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  height: 100%;
+  // justify-content: center;
+  padding-bottom: 90px;
+  overflow: auto;
+}
+
+.roomIdText {
+  margin: 0;
+  margin-bottom: 8px;
+  padding: 0;
+  line-height: 1;
+  font-size: 24px;
+}
+
+.roomId {
+  line-height: 1;
+  margin: 0;
+  margin-bottom: 20px;
+  font-size: 90px;
+  font-weight: 900;
+}
+
+.qrCodeWrapper {
+  width: 100%;
+  max-width: 320px;
+  min-width: 220px;
+  margin-bottom: 20px;
+
+  .qrCodeParent {
+    width: 100%;
+    padding-top: 100%;
+    position: relative;
+
+    .qrCode {
+      position: absolute;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      // width: 50%;
+      // height: 50%;
+      // max-width: 320px;
+      // max-height: 320px;
+      padding: 12px;
+      background: #fff;
+      border-radius: 6px;
+    }
+  }
+
+  @media screen and (min-width: 1024px) {
+  }
+}
+
+.grow {
+  flex: 1;
+}

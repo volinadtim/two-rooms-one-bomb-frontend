@@ -1,0 +1,24 @@
+.copy {
+  user-select: none;
+  cursor: pointer;
+  background: #a694ff44;
+  font-size: 14px;
+  padding: 4px 10px;
+  border-radius: 12px;
+  color: #97a3ff;
+  font-weight: 500;
+  border: 2px solid #808ad75d;
+
+  transition: 0.1s;
+  transform: translateY(0);
+
+  &:hover {
+    transform: translateY(-1px);
+  }
+
+  @media screen and (min-width: 1024px) {
+    font-size: 16px;
+    padding: 8px 14px;
+    border-radius: 17px;
+  }
+}

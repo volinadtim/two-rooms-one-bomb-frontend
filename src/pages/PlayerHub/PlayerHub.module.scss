@@ -1,0 +1,85 @@
+@use '@styles/colors.scss' as *;
+
+.playerHub {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  height: 100%;
+  z-index: 1;
+  position: relative;
+  gap: 12px;
+}
+
+.playerMain {
+  padding: 12px;
+  flex: 1;
+
+  display: flex;
+  align-items: center;
+  // justify-content: center;
+  flex-direction: column;
+  width: 100%;
+  border-radius: 12px;
+  overflow: auto;
+}
+
+.playerList {
+  display: flex;
+  flex-direction: column;
+  padding: 12px 12px 6px;
+  border-radius: 12px;
+  // gap: 5px;
+  width: 100%;
+  margin: 0;
+  // padding: 0;
+  // flex: 1;
+  background: $shadowRed;
+  border-radius: 12px;
+  box-shadow: 7px 7px 15px #2c0505dd, -7px -7px 15px #340507dd;
+
+  .player {
+    padding: 0 12px;
+    display: flex;
+    align-items: center;
+    font-weight: 400;
+    margin: 0;
+    height: 44px;
+    background: $darkRed;
+    border: 2px solid $red;
+    list-style-type: none;
+    background: transparent;
+    border: none;
+    font-size: 13px;
+    color: #fff;
+    // color: #ffcdcd;
+
+    &:not(:last-child) {
+      // border-bottom: 1px solid $darkRed;
+    }
+    // color: $darkRed;
+  }
+}
+
+.inputWrapper {
+  height: 62px;
+}
+
+.input {
+  padding: 16px 12px 20px;
+  font-size: 18px;
+  background: #ffd8d8;
+  border: 2px solid $darkRed;
+  // border: none;
+  box-shadow: 0 2px 0 0px #400, 0 4px 24px -1px #0009,
+    inset 0 4px 5px -1px rgba(255, 93, 93, 0.6);
+  color: $darkRed;
+  font-weight: 600;
+  text-align: center;
+  outline: none;
+  border-radius: 12px;
+  position: fixed;
+  bottom: 5px;
+  left: 5px;
+  width: calc(100% - 10px);
+}
